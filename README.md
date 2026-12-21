@@ -1,149 +1,195 @@
-<!--
-  RAJA.OS — THE DEVELOPER UNIVERSE
-  Built with custom pre-rendered SVG assets.
-  All local assets are stored in the repository root.
--->
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=venom&color=0,0d1117,00ff88&height=200&section=header&text=RAJA%20RETNAM&fontSize=60&fontColor=00ff88&fontAlignY=55&desc=Software%20Developer%20%7C%20SRM%20Trichy&descAlignY=75&descSize=16&descColor=475569&animation=fadeIn" width="100%" alt="RAJA RETNAM — Software Developer" />
+
+<br/>
+
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&pause=1000&color=00FF88&center=true&vCenter=true&width=700&lines=Full+Stack+Developer+%7C+Rust+%2B+WebRTC+Enthusiast;FAANG+Placement+Prep+%7C+DSA+Grinder;Building+p2ptransfer.app+in+Production;B.Tech+CSE+%7C+SRM+Trichy+%7C+Batch+2023-27;Open+to+SDE-1+%2F+SDE-2+Opportunities" alt="Typing animation" />
+
+</div>
+
+---
+
+## `> whoami`
 
 <div align="center">
 
-<!-- 01 — HERO -->
+<img src="./_-whoami.png" width="80%" alt="Developer Profile — Raja Retnam" />
 
-<img src="./hero.svg" width="100%" alt="RAJA.OS — Raja Retnam, Software Developer. Building Digital Experiences. Open to SDE-1 opportunities." />
+</div>
 
-<br/><br/>
+---
 
-<!-- 02 — DEVELOPER PROFILE -->
+## `> cat about.md`
 
-<img src="./profile.svg" width="100%" alt="Developer profile — Raja Retnam R | Software Developer | B.Tech CSE, SRM Trichy, India." />
-
-<br/><br/>
-
-<!-- 03 — TECHNOLOGY GALAXY -->
-
-<img src="./galaxy.svg" width="100%" alt="Technology stack — Java, Rust, TypeScript, JavaScript, React, Next.js, Node.js, Express, Axum, MongoDB, PostgreSQL, Redis, Docker, AWS and more." />
-
-<br/><br/>
-
-<!-- 04 — PROJECT UNIVERSE -->
+<div align="center">
 
 <a href="https://p2ptransfer.app">
-  <img src="./project-p2p.svg" width="100%" alt="Project 01 — p2ptransfer.app: Peer-to-peer file transfer using WebRTC, Rust and Axum." />
+<img src="./card1.svg" width="49%" alt="P2P Transfer Project" />
 </a>
-
-<br/>
-
-<sub>
-  <b><a href="https://p2ptransfer.app">LIVE ↗ p2ptransfer.app</a></b>
-  &nbsp;·&nbsp;
-  <a href="https://github.com/RajaretnamR/secure-p2p-file-transfer-backend-">BACKEND SOURCE ↗</a>
-  &nbsp;·&nbsp;
-  <a href="https://github.com/RajaretnamR/secure-p2p-file-transfer-frontend">FRONTEND SOURCE ↗</a>
-</sub>
-
-<br/><br/>
-
 <a href="https://chromewebstore.google.com/detail/quizbot-ai/eofcjnghgenmffccgkapnibajagkfoao">
-  <img src="./project-ai-form-helper.svg" width="100%" alt="Project 02 — AI Form Helper (QuizBot AI): Chrome extension powered by Groq API and LLaMA 3.3 70B." />
+<img src="./card2.svg" width="49%" alt="AI Form Helper Project" />
 </a>
 
-<br/>
-
-<sub>
-  <b><a href="https://chromewebstore.google.com/detail/quizbot-ai/eofcjnghgenmffccgkapnibajagkfoao">INSTALL ↗ CHROME WEB STORE</a></b>
-  &nbsp;·&nbsp;
-  <a href="https://github.com/RajaretnamR/Ai-MCQ-Helper">SOURCE ↗</a>
-</sub>
-
-<br/><br/>
-
-<a href="https://career-craft-resume-beta.vercel.app">
-  <img src="./project-careercraft.svg" width="100%" alt="Project 03 — CareerCraft AI: AI-powered resume builder." />
+<a href="https://leetcode.com/u/Raja_retnam/">
+<img src="./card3.svg" width="49%" alt="LeetCode Profile" />
+</a>
+<a href="https://rajaretnam.in">
+<img src="./card4.svg" width="49%" alt="Personal Portfolio" />
 </a>
 
-<br/>
+</div>
 
-<sub>
-  <b><a href="https://career-craft-resume-beta.vercel.app">LIVE ↗ CAREERCRAFT AI</a></b>
-  &nbsp;·&nbsp;
-  <a href="https://github.com/RajaretnamR/CareerCraft-Resume-MERN">SOURCE ↗</a>
-</sub>
+---
 
-<br/><br/>
+## `> tech --stack`
 
-<!-- 05 — GITHUB ANALYTICS -->
+### Languages
 
-<img src="./analytics-header.svg" width="100%" alt="GitHub Analytics — Live developer telemetry." />
+<p>
+<img src="https://skillicons.dev/icons?i=java,rust,ts,js&theme=dark" alt="Java, Rust, TypeScript, JavaScript" />
+</p>
 
-<br/><br/>
+### Frontend
 
-<!-- CONTRIBUTION STREAK -->
+<p>
+<img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,html,css,bootstrap&theme=dark" alt="Frontend Technologies" />
+</p>
 
-<img
-  src="https://streak-stats.demolab.com?user=RajaretnamR&background=05080D&border=1F2937&ring=34D399&fire=38BDF8&currStreakNum=E6EDF3&sideNums=E6EDF3&currStreakLabel=34D399&sideLabels=8B98A9&dates=6B7280&stroke=1F2937&border_radius=18"
-  width="100%"
-  alt="GitHub contribution streak statistics"
-/>
+### Backend & Databases
 
-<br/><br/>
+<p>
+<img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,postgres,redis&theme=dark" alt="Backend and Database Technologies" />
+</p>
 
-<!-- GITHUB STATS -->
+### Tools & Cloud
 
-<img
-  src="https://github-readme-stats.vercel.app/api?username=RajaretnamR&show_icons=true&bg_color=05080D&title_color=34D399&text_color=C9D1D9&icon_color=38BDF8&border_color=1F2937&border_radius=18&ring_color=34D399"
-  width="49%"
-  alt="GitHub statistics"
-/>
+<p>
+<img src="https://skillicons.dev/icons?i=git,github,docker,linux,postman,aws,firebase,vercel,vscode&theme=dark" alt="Developer Tools and Cloud Technologies" />
+</p>
 
-<img
-  src="https://github-readme-stats.vercel.app/api/top-langs/?username=RajaretnamR&layout=compact&langs_count=8&bg_color=05080D&title_color=34D399&text_color=C9D1D9&border_color=1F2937&border_radius=18"
-  width="49%"
-  alt="Most-used programming languages"
-/>
+---
 
-<br/><br/>
+## `> ls ./projects`
 
-<!-- CONTRIBUTION SNAKE -->
+<table>
+<tr>
+<td width="50%" valign="top">
 
-<img
-  src="https://raw.githubusercontent.com/RajaretnamR/RajaretnamR/output/github-contribution-grid-snake-dark.svg"
-  width="100%"
-  alt="GitHub contribution activity animation"
-/>
+### 🦀 p2ptransfer.app
 
-<br/><br/>
+![Status](https://img.shields.io/badge/Status-Production-00ff88?style=flat-square)
 
-<!-- 06 — CURRENT MISSIONS -->
+![Live](https://img.shields.io/badge/Live-p2ptransfer.app-00d4ff?style=flat-square&logo=vercel&logoColor=white)
 
-<img src="./missions.svg" width="100%" alt="Current missions — DSA in Java, System Design, Backend Engineering, Full Stack Development and SDE-1 placement preparation." />
+Serverless browser-to-browser peer-to-peer file transfer using **WebRTC DataChannel**.
 
-<br/><br/>
+- SHA-256 integrity verification.
+- Cross-network transfer support.
+- Rust/Axum signaling backend.
+- WebSocket keep-alive.
 
-<!-- 07 — CONNECTION TERMINAL -->
+**Tech Stack**
 
-<img src="./connect.svg" width="100%" alt="Connection Terminal — Open a communication channel." />
+`Rust` `Axum` `WebRTC` `Next.js 15` `WebSockets` `TypeScript`
 
 <br/>
+
+**Links:** [Live Demo](https://p2ptransfer.app) · [Backend](https://github.com/RajaretnamR/secure-p2p-file-transfer-backend-) · [Frontend](https://github.com/RajaretnamR/secure-p2p-file-transfer-frontend)
+
+</td>
+
+<td width="50%" valign="top">
+
+### 🤖 AI Form Helper
+
+![Users](https://img.shields.io/badge/Users-30%2B%20Organic-fbbf24?style=flat-square)
+
+![Platform](https://img.shields.io/badge/Platform-Chrome%20Web%20Store-4285F4?style=flat-square&logo=googlechrome&logoColor=white)
+
+Chrome extension for intelligent form auto-completion using **Groq API + LLaMA 3.3 70B**.
+
+- Intelligent form question detection.
+- Batch processing of form fields.
+- AI-powered answer generation.
+- 30+ organic installs without paid promotion.
+
+**Tech Stack**
+
+`Chrome APIs` `Groq API` `LLaMA 3.3 70B` `TypeScript`
+
+<br/>
+
+**Links:** [Chrome Web Store](https://chromewebstore.google.com/detail/quizbot-ai/eofcjnghgenmffccgkapnibajagkfoao) · [Source Code](https://github.com/RajaretnamR/Ai-MCQ-Helper)
+
+</td>
+</tr>
+</table>
+
+---
+
+## `> contribution analytics`
+
+<div align="center">
+
+<img src="https://streak-stats.demolab.com?user=RajaretnamR&theme=github-dark-blue&hide_border=true&background=0D1117" width="60%" alt="GitHub Contribution Streak" />
+
+<br/><br/>
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=RajaretnamR&theme=react-dark&hide_border=true&bg_color=0D1117&color=00ff88&line=00d4ff&point=00ff88&area=true" width="98%" alt="GitHub Contribution Activity Graph" />
+
+<br/><br/>
+
+<img src="https://raw.githubusercontent.com/RajaretnamR/RajaretnamR/output/github-contribution-grid-snake-dark.svg" width="98%" alt="GitHub Contribution Snake Animation" />
+
+</div>
+
+---
+
+## `> current_focus`
+
+```text
+DSA (Java)              → Arrays, Trees, Graphs, Dynamic Programming
+
+System Design           → HLD, LLD, Distributed Systems
+
+Backend Engineering     → Rust, Axum, WebSockets
+
+Full Stack Product      → Next.js 15, TypeScript, MongoDB
+
+Interview Preparation   → OS, DBMS, CN, OOP
+```
+
+---
+
+## `> connect --all`
+
+<div align="center">
 
 <a href="https://www.linkedin.com/in/raja-retnam/">
-  <img src="./btn-linkedin.svg" width="49%" alt="Connect on LinkedIn" />
-</a>
-<a href="https://github.com/RajaretnamR">
-  <img src="./btn-github.svg" width="49%" alt="Explore GitHub" />
+<img src="https://img.shields.io/badge/LinkedIn-0a66c2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
 </a>
 
-<br/>
+<a href="mailto:rajaretnam.rajasekar@gmail.com">
+<img src="https://img.shields.io/badge/Gmail-ea4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
+</a>
 
 <a href="https://rajaretnam.in">
-  <img src="./btn-portfolio.svg" width="49%" alt="Visit Portfolio" />
-</a>
-<a href="mailto:rajaretnam.rajasekar@gmail.com">
-  <img src="./btn-email.svg" width="49%" alt="Send Email" />
+<img src="https://img.shields.io/badge/Portfolio-00ff88?style=for-the-badge&logo=vercel&logoColor=black" alt="Portfolio" />
 </a>
 
-<br/><br/>
+<a href="https://github.com/RajaretnamR">
+<img src="https://img.shields.io/badge/GitHub-e2e8f0?style=for-the-badge&logo=github&logoColor=black" alt="GitHub" />
+</a>
 
-<!-- 08 — FOOTER -->
+</div>
 
-<img src="./footer.svg" width="100%" alt="End of transmission — RAJA.OS." />
+---
+
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=venom&color=0,00ff88,0d1117&height=100&section=footer" width="100%" alt="RAJA.OS — End of Transmission" />
+
+**Building. Breaking. Learning. Shipping.**
 
 </div>

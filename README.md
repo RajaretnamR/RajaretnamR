@@ -70,61 +70,125 @@
 
 ---
 
-## `> ls ./projects`
+<!-- PROJECT UNIVERSE -->
+
+<h2 align="left">🚀 PROJECT UNIVERSE</h2>
+
+<p align="left">
+  <code>Selected Projects</code> &nbsp;
+  <code>Production Builds</code> &nbsp;
+  <code>Real-World Engineering</code>
+</p>
+
+<br/>
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-### 🦀 p2ptransfer.app
+<div align="center">
 
-![Status](https://img.shields.io/badge/Status-Production-00ff88?style=flat-square)
-
-![Live](https://img.shields.io/badge/Live-p2ptransfer.app-00d4ff?style=flat-square&logo=vercel&logoColor=white)
-
-Serverless browser-to-browser peer-to-peer file transfer using **WebRTC DataChannel**.
-
-- SHA-256 integrity verification.
-- Cross-network transfer support.
-- Rust/Axum signaling backend.
-- WebSocket keep-alive.
-
-**Tech Stack**
-
-`Rust` `Axum` `WebRTC` `Next.js 15` `WebSockets` `TypeScript`
+<a href="https://p2ptransfer.app">
+<img src="./project-p2p.svg" width="100%" alt="p2ptransfer.app — P2P File Transfer"/>
+</a>
 
 <br/>
 
-**Links:** [Live Demo](https://p2ptransfer.app) · [Backend](https://github.com/RajaretnamR/secure-p2p-file-transfer-backend-) · [Frontend](https://github.com/RajaretnamR/secure-p2p-file-transfer-frontend)
+<img src="https://img.shields.io/badge/STATUS-PRODUCTION-00ff88?style=for-the-badge" />
+
+</div>
+
+**p2ptransfer.app**
+
+Browser-to-browser peer-to-peer file transfer powered by WebRTC DataChannel and a Rust/Axum signaling backend.
+
+**Core Engineering**
+- WebRTC DataChannel
+- SHA-256 file integrity verification
+- Cross-network transfers
+- WebSocket signaling
+
+**Technology**
+
+`Rust` `Axum` `WebRTC` `Next.js 15` `TypeScript`
+
+<br/>
+
+<div align="center">
+
+<a href="https://p2ptransfer.app">
+<img src="https://img.shields.io/badge/EXPLORE_LIVE-00ff88?style=for-the-badge&logo=vercel&logoColor=black" />
+</a>
+
+<a href="https://github.com/RajaretnamR/secure-p2p-file-transfer-backend-">
+<img src="https://img.shields.io/badge/BACKEND-1f2937?style=for-the-badge&logo=github" />
+</a>
+
+<a href="https://github.com/RajaretnamR/secure-p2p-file-transfer-frontend">
+<img src="https://img.shields.io/badge/FRONTEND-1f2937?style=for-the-badge&logo=github" />
+</a>
+
+</div>
 
 </td>
 
 <td width="50%" valign="top">
 
-### 🤖 AI Form Helper
+<div align="center">
 
-![Users](https://img.shields.io/badge/Users-30%2B%20Organic-fbbf24?style=flat-square)
-
-![Platform](https://img.shields.io/badge/Platform-Chrome%20Web%20Store-4285F4?style=flat-square&logo=googlechrome&logoColor=white)
-
-Chrome extension for intelligent form auto-completion using **Groq API + LLaMA 3.3 70B**.
-
-- Intelligent form question detection.
-- Batch processing of form fields.
-- AI-powered answer generation.
-- 30+ organic installs without paid promotion.
-
-**Tech Stack**
-
-`Chrome APIs` `Groq API` `LLaMA 3.3 70B` `TypeScript`
+<a href="https://chromewebstore.google.com/detail/quizbot-ai/eofcjnghgenmffccgkapnibajagkfoao">
+<img src="./project-ai-form-helper.svg" width="100%" alt="AI Form Helper — QuizBot AI"/>
+</a>
 
 <br/>
 
-**Links:** [Chrome Web Store](https://chromewebstore.google.com/detail/quizbot-ai/eofcjnghgenmffccgkapnibajagkfoao) · [Source Code](https://github.com/RajaretnamR/Ai-MCQ-Helper)
+<img src="https://img.shields.io/badge/USERS-30%2B_ORGANIC-fbbf24?style=for-the-badge" />
+
+</div>
+
+**AI Form Helper — QuizBot AI**
+
+AI-powered Chrome extension that detects form questions and generates answers using LLM inference.
+
+**Core Engineering**
+- Intelligent form question detection
+- Batch form-field processing
+- Groq API integration
+- LLaMA 3.3 70B inference
+
+**Technology**
+
+`TypeScript` `Chrome APIs` `Groq API` `LLaMA 3.3`
+
+<br/>
+
+<div align="center">
+
+<a href="https://chromewebstore.google.com/detail/quizbot-ai/eofcjnghgenmffccgkapnibajagkfoao">
+<img src="https://img.shields.io/badge/INSTALL_EXTENSION-4285F4?style=for-the-badge&logo=googlechrome&logoColor=white" />
+</a>
+
+<a href="https://github.com/RajaretnamR/Ai-MCQ-Helper">
+<img src="https://img.shields.io/badge/SOURCE_CODE-1f2937?style=for-the-badge&logo=github" />
+</a>
+
+</div>
 
 </td>
 </tr>
 </table>
+
+<br/>
+
+<div align="center">
+
+**MORE PROJECTS & EXPERIMENTS**
+
+<a href="https://rajaretnam.in">
+<img src="https://img.shields.io/badge/EXPLORE_ALL_PROJECTS-00ff88?style=for-the-badge&logo=vercel&logoColor=black" />
+</a>
+
+</div>
 
 ---
 
